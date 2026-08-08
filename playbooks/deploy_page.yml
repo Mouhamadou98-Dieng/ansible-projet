@@ -1,0 +1,25 @@
+- name: Déploiement de la page web personnalisée
+  hosts: webserver
+  become: yes
+
+
+  vars_files:
+    -  vars.yml 
+
+
+  tasks:
+    - name: Déployer la page index.html personnalisée
+      template:
+        src: ../templates/index.html.j2
+        dest: /var/www/html/index.html
+        owner: www-data
+        group: www-data
+        mode: '0644'
+      notify: Redémarrer Apache
+
+
+  handlers:
+    - name: Redémarrer Apache
+      service:
+        name: apache2
+        state: restarted

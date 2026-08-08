@@ -1,0 +1,13 @@
+---
+nom_serveur: "web01"
+ip_serveur: "192.168.1.103"
+port_http: 80
+service_web: "Apache"
+nom_projet: "Automatisation du Déploiement d'un Serveur Web"
+nom_formation: "Master 1 S2 P8 - EC Ansible"
+date_realisation: "06-08-2026"
+membre1_nom: "Mouhamadou Djiby Dieng"
+membre1_role: "Administrateur Système"
+membre2_nom: "Nogaye Mbodj"
+membre2_role: "Administratrice Système"
+

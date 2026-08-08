@@ -1,0 +1,19 @@
+---
+- name: Installation et configuration Apache
+  hosts: webserver
+  become: true
+
+  tasks:
+
+    - name: Mettre à jour le cache APT et installer Apache2
+      apt:
+        name: apache2
+        state: present
+        update_cache: yes
+
+
+    - name: Démarrer et activer apache2 au démarrage
+      service:
+        name: apache2
+        state: started
+        enabled: yes
